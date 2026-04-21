@@ -19,3 +19,4 @@ NotebookLM orqali aniqlangan xronologiya:
 
 ---
 *Bajaruvchi: [Sizning Ismingiz]*
+<img width="1280" height="870" alt="image" src="https://github.com/user-attachments/assets/8262901b-ce81-4977-8cbb-b94597c0fc98" />
